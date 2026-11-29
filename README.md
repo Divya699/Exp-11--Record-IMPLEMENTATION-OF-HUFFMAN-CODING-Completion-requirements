@@ -30,7 +30,7 @@ print the characters and its huffmancode.
 ### REGISTER NO: 212225240037
 ```
 # Step 1: Get the input string
-input_string = "huffman coding"  # Example input string
+input_string = "DIVYA PRIYA S"  # Example input string
 # Step 2: Calculate frequency of each character in the input string
 frequency = {}
 for char in input_string:
