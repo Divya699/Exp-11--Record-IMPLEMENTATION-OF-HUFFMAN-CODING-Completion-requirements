@@ -84,7 +84,8 @@ for char, code in huffman_codes.items():
 
 ## OUTPUT 
 
-<img width="537" height="635" alt="image" src="https://github.com/user-attachments/assets/9cbf2a1f-de22-4257-af0d-a8d1f502b27f" />
+<img width="627" height="622" alt="image" src="https://github.com/user-attachments/assets/bd8a4282-74d3-4120-8e43-773971193e6d" />
+
 
 
 ## Result
